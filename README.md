@@ -158,6 +158,7 @@ Dozer 操作方法很简单，Dozer运行后在菜单栏会出现一个「‧」
 - [InsomniaX](https://www.macupdate.com/app/mac/22211/insomniax) - 合上盖子不眠不休，继续听歌下载。
 - [NoSleep](https://www.macupdate.com/app/mac/37991/nosleep) - 合上盖子不休眠，可根据是否连接电源单独设置。
 - Finder
+    - [DirDeck](https://dirdeck.com/) - 原生 macOS 一站式文件工作台，集成多窗格/多标签页、层级书签、闪电搜索、超级预览、压缩包直编、文件导图、图片/PDF/批量重命名、文件浮窗与磁盘清理等 24 项能力，支持 7 天全功能免费试用。
     - [Quicklook-Plugins](https://github.com/sindresorhus/quick-look-plugins) - Finder快速预览文件插件。
     - [Path Finder](http://www.cocoatech.com/pathfinder/) - 强大的Finder替代者，拥有很多特性。
     - [TotalFinder](http://totalfinder.binaryage.com/) - 强大的Finder替代者，界面风格像Chrome。【荐】
