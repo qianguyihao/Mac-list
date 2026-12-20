@@ -324,6 +324,7 @@ Smooth Scroll 提供了一些晦涩难懂的数值型设置选项，我认为默
 - 飞书
 
 - [zoom](https://zoom.us/)
+- [ReMynd](https://remyndai.com) - macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 
 ### Email 邮件客户端
 
